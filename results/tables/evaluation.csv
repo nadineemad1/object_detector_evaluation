@@ -1,0 +1,4 @@
+detector,your_ap50,pycocotools_ap50,your_ap_50_95,pycocotools_ap_50_95,seconds_per_image,device,threads
+Faster R-CNN,0.6039,0.6039,0.3877,0.3877,0.7949,cpu,4
+RetinaNet,0.5680,0.5687,0.3742,0.3743,0.8364,cpu,4
+SSDlite,0.3454,0.3454,0.2208,0.2208,0.0649,cpu,4
