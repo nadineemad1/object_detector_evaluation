@@ -1,0 +1,4 @@
+detector,median_seconds_per_image,mean_seconds_per_image,device,threads,images,processor,raw_boxes,torch
+Faster R-CNN,0.7949,0.7987,cpu,4,500,arm,112647,2.11.0
+RetinaNet,0.8364,0.8289,cpu,4,500,arm,510926,2.11.0
+SSDlite,0.0649,0.0653,cpu,4,500,arm,56053,2.11.0

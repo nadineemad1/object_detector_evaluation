@@ -1,0 +1,8 @@
+data/
+results/detections/
+results_quick/
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+*.zip
