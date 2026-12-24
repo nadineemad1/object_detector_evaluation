@@ -1,0 +1,4 @@
+detector,small_never_found,medium_never_found,large_never_found,small_boxes,medium_boxes,large_boxes
+Faster R-CNN,0.3610,0.1856,0.0774,1191,1336,1124
+RetinaNet,0.3854,0.1677,0.0658,1191,1336,1124
+SSDlite,0.9236,0.5981,0.1335,1191,1336,1124

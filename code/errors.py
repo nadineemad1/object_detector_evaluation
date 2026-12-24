@@ -32,5 +32,17 @@ def error_kind(box, own_boxes, other_boxes):
     own_boxes = np.asarray(own_boxes, dtype=np.float64).reshape(-1, 4)
     other_boxes = np.asarray(other_boxes, dtype=np.float64).reshape(-1, 4)
     # STUDENT BEGIN 4.1
-    raise NotImplementedError("TODO 4.1: implement error_kind. See its docstring and the handout.")
+
+    box = np.asarray(box, dtype=np.float64).reshape(1, 4)
+    best_own = np.max(iou(box, own_boxes), initial=0.0)
+    best_other = np.max(iou(box, other_boxes), initial=0.0)
+
+    if best_own > 0.5:
+        return "duplicate"
+    if best_own > 0.1:
+        return "loc"
+    if best_other > 0.1:
+        return "confused"
+    return "background"
+
     # STUDENT END 4.1

@@ -1,0 +1,4 @@
+input_size,small_never_found,medium_never_found,large_never_found,small_boxes,your_ap50,seconds_per_image,minutes_for_200_images
+400,0.6660,0.3191,0.0925,527,0.5144,2.5598,8.3809
+800,0.3909,0.2210,0.0749,527,0.5834,0.7949,2.6622
+1000,0.3586,0.2014,0.0771,527,0.5952,9.7533,32.5217
